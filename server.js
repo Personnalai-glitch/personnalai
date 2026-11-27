@@ -1,1 +1,311 @@
-const _0x1dd0aa=_0x5654;(function(_0xe2ce68,_0x4ea7bd){const _0x514075=_0x5654,_0x15ecf3=_0xe2ce68();while(!![]){try{const _0x5c6f12=-parseInt(_0x514075(0x1e2))/0x1+-parseInt(_0x514075(0x18b))/0x2+parseInt(_0x514075(0x227))/0x3*(parseInt(_0x514075(0x185))/0x4)+parseInt(_0x514075(0x203))/0x5+parseInt(_0x514075(0x1be))/0x6+-parseInt(_0x514075(0x1aa))/0x7+-parseInt(_0x514075(0x1d7))/0x8;if(_0x5c6f12===_0x4ea7bd)break;else _0x15ecf3['push'](_0x15ecf3['shift']());}catch(_0x1ec5c1){_0x15ecf3['push'](_0x15ecf3['shift']());}}}(_0x2d59,0xc8c87));const _0x66b019=(function(){let _0xf3128e=!![];return function(_0x58b103,_0x18a3ab){const _0x5e6769=_0x5654;if('njSBq'===_0x5e6769(0x1f6)){const _0x3239d9=_0xf3128e?function(){const _0x221762=_0x5e6769;if(_0x18a3ab){const _0x590f48=_0x18a3ab[_0x221762(0x17d)](_0x58b103,arguments);return _0x18a3ab=null,_0x590f48;}}:function(){};return _0xf3128e=![],_0x3239d9;}else return![];};}()),_0x53369c=_0x66b019(this,function(){const _0xc83370=_0x5654;if(_0x53369c['bind']()['toString']()[_0xc83370(0x1b0)]('\x0a')!==-0x1)return;return _0x53369c[_0xc83370(0x1ff)]()[_0xc83370(0x1ee)](_0xc83370(0x1e9))[_0xc83370(0x1ff)]()[_0xc83370(0x1ca)](_0x53369c)[_0xc83370(0x1ee)](_0xc83370(0x1e9));});function _0x2d59(){const _0x4ab8d5=['body','Public','abs','/api/health','Clé\x20invalide','Fichier\x20introuvable','L\x27IA\x20n\x27a\x20pas\x20renvoyé\x20de\x20format\x20JSON\x20valide.','function\x20*\x5c(\x20*\x5c)','/api/generate-image','xvwUb','/v1/videos','/v1/chat/completions','1:1','\x20scènes.\x0a3.\x20PROMPTS\x20VIDÉO\x20:\x20Décris\x20uniquement\x20le\x20plan\x20de\x20caméra\x20(ex:\x20\x22Gros\x20plan\x22,\x20\x22Plan\x20large\x22)\x20+\x20l\x27action\x20exacte\x20dictée\x20par\x20l\x27utilisateur\x20+\x20les\x20dialogues.\x0a4.\x20N\x27inclus\x20AUCUNE\x20description\x20physique\x20(pas\x20d\x27âge,\x20pas\x20de\x20vêtements,\x20pas\x20de\x20couleur\x20de\x20cheveux).\x20L\x27apparence\x20est\x20gérée\x20par\x20les\x20images\x20de\x20référence.\x0a5.\x20FORMAT\x20DE\x20SORTIE\x20:\x20Un\x20JSON\x20parfait,\x20sans\x20texte\x20avant/après.\x0a{\x0a\x20\x20\x22titre\x22:\x20\x22Titre\x20de\x20l\x27histoire\x22,\x0a\x20\x20\x22synopsis\x22:\x20\x22Synopsis\x20basé\x20UNIQUEMENT\x20sur\x20le\x20texte\x20de\x20l\x27utilisateur\x22,\x0a\x20\x20\x22direction_artistique\x22:\x20{\x20\x22palette\x22:\x20\x22Déduite\x20du\x20texte\x22,\x20\x22lumiere\x22:\x20\x22Déduite\x20du\x20texte\x22,\x20\x22ambiance\x22:\x20\x22Déduite\x20du\x20texte\x22\x20},\x0a\x20\x20\x22scenes\x22:\x20[\x20{\x20\x22numero\x22:\x201,\x20\x22titre\x22:\x20\x22Titre\x20scene\x22,\x20\x22duree\x22:\x2012,\x20\x22description_action\x22:\x20\x22Description\x20narrative\x22,\x20\x22prompt_video\x22:\x20\x22Plan\x20+\x20Action\x20+\x20Dialogue\x20(si\x20fourni)\x22\x20}\x20]\x0a}','btGPZ','/api/download/:id','from',',\x20cinematic\x20camera\x20movement,\x20smooth\x20tracking\x20shot,\x20filmic\x20color\x20grading,\x20atmospheric\x20lighting,\x20high\x20detail','LBfKj','gFBRF','sejHa','taskId','Image\x20introuvable','image','gger','action','text','attachment;\x20filename=\x22videoai-','map','listen','7225918MpVJTN','YQokX','images','startsWith','reject','apiKey','indexOf','use',',\x20cinematic\x20photography,\x20shot\x20on\x20ARRI\x20Alexa,\x2035mm\x20lens,\x20dramatic\x20volumetric\x20lighting,\x20shallow\x20depth\x20of\x20field,\x20film\x20grain,\x20hyper-realistic,\x208k\x20resolution,\x20color\x20graded\x20like\x20a\x20movie\x20scene','jpg','bjShY','\x5c+\x5c+\x20*(?:[a-zA-Z_$][0-9a-zA-Z_$]*)','init','index.html','reference','\x0a\x0aNOMBRE\x20DE\x20SCÈNES\x20EXACT\x20:\x20','reNjP','agnes-image-2.5-flash','shift','filter','4533864DxfoQo','error','input','message','sendFile','SQrpy','prompt','processing','length','data:image/jpeg;base64,','WeFjK','parse','constructor','80mb','Tâche\x20introuvable','headers','while\x20(true)\x20{}','/health','url','<Picture\x20','Cache-Control','yhKDr','query','\x0aFORMAT\x20:\x20','img_','3867672zMCIXK','xpfzZ','plpxP','log','metadata','data:','delete','replace','debu',').\x20Do\x20NOT\x20invent\x20new\x20faces.\x20Match\x20the\x20reference\x20images\x20perfectly.\x20Scene\x20description:\x20','&model_name=agnes-video-2.5-flash','793808pwCAYG','/temp-image','/api/temp-image/','stringify','set','arrayBuffer','post','(((.+)+)+)+$','agnes-video-2.5-flash','base64','jobs','Tu\x20es\x20une\x20IA.\x20Réponds\x20en\x20français.\x20Formate\x20en\x20Markdown.','search','Bearer\x20','Erreur\x20download','RÔLE\x20:\x20Tu\x20es\x20un\x20simple\x20exécutant.\x20Ton\x20seul\x20but\x20est\x20de\x20découper\x20le\x20texte\x20de\x20l\x27utilisateur\x20en\x20exactement\x20','/api/chat','resolve','choices','Prompt\x20manquant','njSBq','GET','16:9','stateObject','trim','system','data:image','setHeader','public,\x20max-age=86400','toString','✅\x20Serveur\x20prêt\x20sur\x20','params','slice','7869890xMBzpp','method','http://localhost:','mode','GVdJB','Erreur\x20API','video_id','OVMhk','split','user','\x20scènes\x20de\x2012\x20secondes.\x0aTu\x20n\x27es\x20PAS\x20un\x20scénariste.\x20Tu\x20N\x27AS\x20PAS\x20le\x20droit\x20d\x27inventer\x20des\x20actions,\x20des\x20détails\x20ou\x20des\x20personnages.\x0a\x0aRÈGLES\x20ABSOLUES\x20:\x0a1.\x20RESPECT\x20DU\x20TEXTE\x20:\x20Tu\x20dois\x20suivre\x20l\x27IDÉE\x20DE\x20L\x27UTILISATEUR\x20à\x20la\x20lettre.\x20S\x27il\x20donne\x20des\x20dialogues,\x20tu\x20DOIS\x20les\x20copier-coller\x20textuellement\x20dans\x20les\x20scènes.\x20S\x27il\x20décrit\x20une\x20action\x20précise,\x20tu\x20dois\x20l\x27inclure.\x20N\x27invente\x20RIEN.\x0a2.\x20DÉCOUPAGE\x20:\x20Répartis\x20l\x27histoire\x20(début,\x20milieu,\x20fin)\x20équitablement\x20sur\x20les\x20','counter','abort','720P','status','HIRnz','Content-Disposition','join','json','now','content','signal','path','bsgVM','Clé\x20API\x20manquante.','has','test','/agnesapi?video_id=','agnes-3.0-flash','application/json','failed','VkIij','push','rwvBo','wkBgW','https://apihub.agnes-ai.com','2926029UkZqjD','image_url','floor','random','POST','JgKJd','charCodeAt','isArray','string','L\x27idée\x20est\x20manquante.','x-api-key','call','Aucune\x20image\x20renvoyée.','lastSubmit','CMNCQ','apply','/api','catch','data','IDÉE\x20DE\x20L\x27UTILISATEUR\x20À\x20SUIVRE\x20À\x20LA\x20LETTRE\x20:\x0a','uadLB','get','wbiIG','4mPzVDU','completed','send','concat','Content-Type','static','346034PonYxc'];_0x2d59=function(){return _0x4ab8d5;};return _0x2d59();}_0x53369c();const _0x27a2d0=(function(){let _0x1c54b9=!![];return function(_0x458dbf,_0x2a1a80){const _0x14910b=_0x1c54b9?function(){const _0x5376c5=_0x5654;if(_0x2a1a80){if(_0x5376c5(0x21a)===_0x5376c5(0x1ab)){const _0x2db7a7=_0x5157e8[_0x3cff4d[_0x5376c5(0x1c6)]-0x1];_0x2db7a7['content']=[{'type':_0x5376c5(0x1a6),'text':_0x2db7a7[_0x5376c5(0x217)]},{'type':'image_url','image_url':{'url':_0x5376c5(0x1c7)[_0x5376c5(0x188)](_0x3fdfa0)}}];}else{const _0x8328be=_0x2a1a80[_0x5376c5(0x17d)](_0x458dbf,arguments);return _0x2a1a80=null,_0x8328be;}}}:function(){};return _0x1c54b9=![],_0x14910b;};}());(function(){_0x27a2d0(this,function(){const _0x77356a=_0x5654,_0x1b7667=new RegExp(_0x77356a(0x193)),_0x4e433f=new RegExp(_0x77356a(0x1b5),'i'),_0x408e3d=_0x7cb8eb(_0x77356a(0x1b6));if(!_0x1b7667[_0x77356a(0x21d)](_0x408e3d+'chain')||!_0x4e433f[_0x77356a(0x21d)](_0x408e3d+_0x77356a(0x1c0)))_0x408e3d('0');else{if(_0x77356a(0x1ba)==='JzXcY'){let _0x1d0a4c=0x0;for(let _0x198015=0x0;_0x198015<_0x24c6b1['length'];_0x198015++){_0x1d0a4c=(_0x1d0a4c<<0x5)-_0x1d0a4c+_0x740647[_0x77356a(0x22d)](_0x198015),_0x1d0a4c|=0x0;}return'q_'+_0x50e9bf[_0x77356a(0x18e)](_0x1d0a4c);}else _0x7cb8eb();}})();}());const express=require('express'),path=require('path'),app=express(),API_BASE=_0x1dd0aa(0x226),DEFAULT_KEY=process.env.AGNES_API_KEY||null;app['use'](express['json']({'limit':_0x1dd0aa(0x1cb)})),app[_0x1dd0aa(0x1b1)](express[_0x1dd0aa(0x18a)](path[_0x1dd0aa(0x214)](__dirname,_0x1dd0aa(0x18d))));const RENDER_URL=process.env.RENDER_EXTERNAL_URL||_0x1dd0aa(0x205)[_0x1dd0aa(0x188)](process.env.PORT||0xbb8);process.env.RENDER_EXTERNAL_URL&&setInterval(async()=>{const _0x4daf1e=_0x1dd0aa;try{await fetch(''['concat'](RENDER_URL,_0x4daf1e(0x18f)),{'method':_0x4daf1e(0x1f7)});}catch(_0x19bda8){}},0x5*0x3c*0x3e8);const tempImages=new Map();app[_0x1dd0aa(0x183)]('/api/temp-image/:id',(_0x14737d,_0x80ecb9)=>{const _0x599ec9=_0x1dd0aa,_0x550a27=tempImages['get'](_0x14737d[_0x599ec9(0x201)]['id']);if(!_0x550a27)return _0x80ecb9['status'](0x194)['send'](_0x599ec9(0x1a2));const _0x456a5e=_0x550a27[_0x599ec9(0x20b)](',')[0x1],_0x136b8c=Buffer[_0x599ec9(0x19c)](_0x456a5e,'base64');_0x80ecb9[_0x599ec9(0x1fd)](_0x599ec9(0x189),'image/jpeg'),_0x80ecb9[_0x599ec9(0x1fd)](_0x599ec9(0x1d2),_0x599ec9(0x1fe)),_0x80ecb9[_0x599ec9(0x187)](_0x136b8c);});function getApiKey(_0x8ff701){const _0x492ee7=_0x1dd0aa,_0x54d18a=_0x8ff701[_0x492ee7(0x1cd)][_0x492ee7(0x178)];if(typeof _0x54d18a===_0x492ee7(0x176)&&_0x54d18a[_0x492ee7(0x1fa)]())return _0x54d18a[_0x492ee7(0x1fa)]();const _0x2365a9=_0x8ff701['headers']['authorization'];if(typeof _0x2365a9===_0x492ee7(0x176)&&_0x2365a9[_0x492ee7(0x1ad)](_0x492ee7(0x1ef)))return _0x2365a9[_0x492ee7(0x202)](0x7)[_0x492ee7(0x1fa)]();return DEFAULT_KEY;}async function apiFetch(_0x362159,_0x93be4a={},_0x1b9fe4=0x1d4c0){const _0x4bbc6d=_0x1dd0aa,_0x1eccf7=new AbortController(),_0x1b7043=setTimeout(()=>_0x1eccf7[_0x4bbc6d(0x20f)](),_0x1b9fe4);try{if('RdLhL'!==_0x4bbc6d(0x195))return await fetch(_0x362159,{..._0x93be4a,'signal':_0x1eccf7[_0x4bbc6d(0x218)],'keepalive':!![]});else{if(_0x582982['bind']()['toString']()[_0x4bbc6d(0x1b0)]('\x0a')!==-0x1)return;return _0x3c86ca[_0x4bbc6d(0x1ff)]()[_0x4bbc6d(0x1ee)]('(((.+)+)+)+$')['toString']()[_0x4bbc6d(0x1ca)](_0x46ae03)['search']('(((.+)+)+)+$');}}finally{if(_0x4bbc6d(0x182)===_0x4bbc6d(0x19e)){const _0x556941=_0x51b268(_0x149d9d);if(!_0x34b991[_0x4bbc6d(0x21c)](_0x556941))_0x4bfbcf[_0x4bbc6d(0x1e6)](_0x556941,{'jobs':[],'processing':![],'lastSubmit':0x0});return _0x548b20[_0x4bbc6d(0x183)](_0x556941);}else clearTimeout(_0x1b7043);}}app['use'](_0x1dd0aa(0x17e),(_0x17be75,_0x5a457f,_0x17ff50)=>{const _0x474925=_0x1dd0aa;if(_0x17be75[_0x474925(0x219)]===_0x474925(0x1cf)&&_0x17be75[_0x474925(0x204)]===_0x474925(0x1f7))return _0x17ff50();if(_0x17be75[_0x474925(0x219)]['startsWith'](_0x474925(0x1e3)))return _0x17ff50();const _0x5b0f90=getApiKey(_0x17be75);if(!_0x5b0f90)return _0x5a457f['status'](0x191)[_0x474925(0x215)]({'error':_0x474925(0x21b)});_0x17be75['apiKey']=_0x5b0f90,_0x17ff50();});const SUBMIT_INTERVAL_MS=0x30d4,queues=new Map(),activeTasks=new Map();function queueKey(_0x2a3bfa){const _0x32bce9=_0x1dd0aa;let _0x2ef3ca=0x0;for(let _0x4d58a5=0x0;_0x4d58a5<_0x2a3bfa['length'];_0x4d58a5++){_0x2ef3ca=(_0x2ef3ca<<0x5)-_0x2ef3ca+_0x2a3bfa[_0x32bce9(0x22d)](_0x4d58a5),_0x2ef3ca|=0x0;}return'q_'+Math[_0x32bce9(0x18e)](_0x2ef3ca);}function getOrCreateQueue(_0x37e3b1){const _0x42c3f1=_0x1dd0aa,_0x5a1e70=queueKey(_0x37e3b1);if(!queues['has'](_0x5a1e70))queues['set'](_0x5a1e70,{'jobs':[],'processing':![],'lastSubmit':0x0});return queues[_0x42c3f1(0x183)](_0x5a1e70);}async function processQueue(_0x1d9e9c){const _0x4929c5=_0x1dd0aa,_0x4d2829=getOrCreateQueue(_0x1d9e9c);if(_0x4d2829[_0x4929c5(0x1c5)]||_0x4d2829[_0x4929c5(0x1ec)]['length']===0x0)return;_0x4d2829[_0x4929c5(0x1c5)]=!![];while(_0x4d2829[_0x4929c5(0x1ec)][_0x4929c5(0x1c6)]>0x0){const _0x24fbaa=_0x4d2829[_0x4929c5(0x1ec)][0x0],_0x3d8671=Date['now']()-_0x4d2829[_0x4929c5(0x17b)];if(_0x3d8671<SUBMIT_INTERVAL_MS)await new Promise(_0x1dbc25=>setTimeout(_0x1dbc25,SUBMIT_INTERVAL_MS-_0x3d8671));try{if(_0x4929c5(0x212)===_0x4929c5(0x224)){if(_0x152eea)return _0x1257f6;else _0x59b6cf(0x0);}else{const _0x1c63ef=await apiFetch(''[_0x4929c5(0x188)](API_BASE,_0x4929c5(0x196)),{'method':_0x4929c5(0x22b),'headers':{'Authorization':_0x4929c5(0x1ef)[_0x4929c5(0x188)](_0x1d9e9c),'Content-Type':_0x4929c5(0x220)},'body':JSON[_0x4929c5(0x1e5)](_0x24fbaa[_0x4929c5(0x18c)])},0x7530);if(_0x1c63ef['status']===0x1ad||_0x1c63ef['status']===0x1f7){await new Promise(_0x13d514=>setTimeout(_0x13d514,0x3a98));continue;}const _0x24d596=await _0x1c63ef[_0x4929c5(0x215)]();if(!_0x1c63ef['ok'])throw new Error(_0x24d596[_0x4929c5(0x1bf)]?.[_0x4929c5(0x1c1)]||'Erreur');_0x4d2829[_0x4929c5(0x17b)]=Date[_0x4929c5(0x216)](),_0x4d2829['jobs'][_0x4929c5(0x1bc)]();const _0x3634ec=_0x24d596[_0x4929c5(0x209)]||_0x24d596['id'];activeTasks[_0x4929c5(0x1e6)](_0x24fbaa[_0x4929c5(0x1a1)],{'status':_0x4929c5(0x1c5),'videoId':_0x3634ec,'url':null}),pollVideoStatus(_0x1d9e9c,_0x24fbaa[_0x4929c5(0x1a1)],_0x3634ec),_0x24fbaa[_0x4929c5(0x1f3)]({'id':_0x3634ec});}}catch(_0x47e42a){_0x4929c5(0x222)!=='VkIij'?(_0x148643(_0x2d7047),_0x14128f[_0x4929c5(0x1e6)](_0xd8503f,{'status':_0x4929c5(0x186),'videoId':_0x539195,'url':_0x494b54[_0x4929c5(0x1d0)]||_0x3ad543['metadata']?.[_0x4929c5(0x1d0)]})):(_0x4d2829[_0x4929c5(0x1ec)][_0x4929c5(0x1bc)](),_0x24fbaa[_0x4929c5(0x1ae)](_0x47e42a),activeTasks[_0x4929c5(0x1e6)](_0x24fbaa[_0x4929c5(0x1a1)],{'status':_0x4929c5(0x221),'videoId':null,'url':null}));}}_0x4d2829[_0x4929c5(0x1c5)]=![];}function enqueueVideoJob(_0x25e528,_0x2f6224,_0x1b2c2c){return new Promise((_0x3908ab,_0x48406e)=>{const _0x5b0add=_0x5654,_0x25dd34=getOrCreateQueue(_0x25e528);_0x25dd34['jobs'][_0x5b0add(0x223)]({'body':_0x2f6224,'taskId':_0x1b2c2c,'resolve':_0x3908ab,'reject':_0x48406e}),processQueue(_0x25e528)['catch'](console['error']);});}async function pollVideoStatus(_0x35f13c,_0x5c6f19,_0x559d9d){const _0x2732b6=setInterval(async()=>{const _0x4d9336=_0x5654;try{if(_0x4d9336(0x1b4)!==_0x4d9336(0x17c)){const _0x239301=await apiFetch(''[_0x4d9336(0x188)](API_BASE,_0x4d9336(0x21e))[_0x4d9336(0x188)](_0x559d9d,_0x4d9336(0x1e1)),{'headers':{'Authorization':_0x4d9336(0x1ef)[_0x4d9336(0x188)](_0x35f13c)}},0x4e20),_0x247ffd=await _0x239301['json']();if(_0x247ffd['status']===_0x4d9336(0x186)&&(_0x247ffd['url']||_0x247ffd['metadata']?.[_0x4d9336(0x1d0)]))clearInterval(_0x2732b6),activeTasks['set'](_0x5c6f19,{'status':'completed','videoId':_0x559d9d,'url':_0x247ffd[_0x4d9336(0x1d0)]||_0x247ffd[_0x4d9336(0x1db)]?.['url']});else _0x247ffd['status']===_0x4d9336(0x221)&&(_0x4d9336(0x20a)!==_0x4d9336(0x20a)?_0x2beffa(_0x4c5f77):(clearInterval(_0x2732b6),activeTasks[_0x4d9336(0x1e6)](_0x5c6f19,{'status':_0x4d9336(0x221),'videoId':_0x559d9d,'url':null})));}else return!![];}catch(_0x353431){}},0x1388);}app[_0x1dd0aa(0x183)](_0x1dd0aa(0x18f),(_0x2cf941,_0x1328e0)=>_0x1328e0[_0x1dd0aa(0x215)]({'status':'awake'})),app[_0x1dd0aa(0x1e8)]('/api/health',async(_0x367af7,_0x1e6a11)=>{const _0x1724c7=_0x1dd0aa;try{const _0x22e8c3=await apiFetch(''[_0x1724c7(0x188)](API_BASE,'/v1/chat/completions'),{'method':_0x1724c7(0x22b),'headers':{'Authorization':_0x1724c7(0x1ef)[_0x1724c7(0x188)](_0x367af7[_0x1724c7(0x1af)]),'Content-Type':'application/json'},'body':JSON[_0x1724c7(0x1e5)]({'model':'agnes-3.0-flash','messages':[{'role':_0x1724c7(0x20c),'content':'ping'}],'max_tokens':0x1})},0x3a98);if(_0x22e8c3['ok'])return _0x1e6a11[_0x1724c7(0x215)]({'valid':!![]});return _0x1e6a11[_0x1724c7(0x211)](0x191)[_0x1724c7(0x215)]({'valid':![],'error':_0x1724c7(0x190)});}catch(_0x265c4f){_0x1e6a11[_0x1724c7(0x211)](0x1f4)[_0x1724c7(0x215)]({'valid':![],'error':_0x265c4f[_0x1724c7(0x1c1)]});}}),app[_0x1dd0aa(0x1e8)](_0x1dd0aa(0x1f2),async(_0x3a94a3,_0x496db8)=>{const _0x1906a6=_0x1dd0aa;try{const {messages:_0x3014c7,imageBase64:_0x3b2ef8}=_0x3a94a3[_0x1906a6(0x18c)],_0xda0271={'role':_0x1906a6(0x1fb),'content':_0x1906a6(0x1ed)};let _0x43eccd=_0x3014c7[_0x1906a6(0x1a8)](_0x310524=>({..._0x310524}));if(_0x3b2ef8){const _0x5266ff=_0x43eccd[_0x43eccd[_0x1906a6(0x1c6)]-0x1];_0x5266ff[_0x1906a6(0x217)]=[{'type':_0x1906a6(0x1a6),'text':_0x5266ff[_0x1906a6(0x217)]},{'type':_0x1906a6(0x228),'image_url':{'url':_0x1906a6(0x1c7)['concat'](_0x3b2ef8)}}];}const _0x5df327=await apiFetch(''[_0x1906a6(0x188)](API_BASE,'/v1/chat/completions'),{'method':_0x1906a6(0x22b),'headers':{'Authorization':'Bearer\x20'['concat'](_0x3a94a3[_0x1906a6(0x1af)]),'Content-Type':_0x1906a6(0x220)},'body':JSON[_0x1906a6(0x1e5)]({'model':_0x1906a6(0x21f),'messages':[_0xda0271,..._0x43eccd],'temperature':0.6,'max_tokens':0x1000})}),_0x1639ad=await _0x5df327['json']();if(!_0x5df327['ok'])throw new Error(_0x1639ad['error']?.[_0x1906a6(0x1c1)]||_0x1906a6(0x208));_0x496db8[_0x1906a6(0x215)]({'content':_0x1639ad[_0x1906a6(0x1f4)][0x0][_0x1906a6(0x1c1)][_0x1906a6(0x217)]});}catch(_0x1e14c0){_0x496db8['status'](0x1f4)[_0x1906a6(0x215)]({'error':_0x1e14c0[_0x1906a6(0x1c1)]});}}),app[_0x1dd0aa(0x1e8)](_0x1dd0aa(0x194),async(_0xf96545,_0x378d31)=>{const _0x20272b=_0x1dd0aa;try{const {prompt:_0x5298ba,format:_0x5dd06d,imageBase64:_0x786606,images:_0x12b319}=_0xf96545[_0x20272b(0x18c)],_0x46218d=''[_0x20272b(0x188)](_0x5298ba,_0x20272b(0x1b2)),_0x4e2b55={'model':_0x20272b(0x1bb),'prompt':_0x46218d,'size':'1K','ratio':_0x5dd06d||_0x20272b(0x198),'extra_body':{'response_format':_0x20272b(0x1d0)}};let _0x100482=[];if(_0x12b319&&Array['isArray'](_0x12b319)&&_0x12b319[_0x20272b(0x1c6)]>0x0)_0x100482=_0x12b319[_0x20272b(0x1bd)](Boolean)[_0x20272b(0x202)](0x0,0x5);else{if(_0x786606)_0x100482=[_0x786606];}if(_0x100482[_0x20272b(0x1c6)]>0x0){if(_0x20272b(0x1c3)===_0x20272b(0x1c3)){const _0x15dc72=_0x100482['map']((_0x2717de,_0x27079d)=>{const _0x30d9f4=_0x20272b;if(_0x30d9f4(0x1c8)===_0x30d9f4(0x19a))_0x23be88[_0x30d9f4(0x1ec)][_0x30d9f4(0x1bc)](),_0x27d34b[_0x30d9f4(0x1ae)](_0x56515b),_0x22fcb7[_0x30d9f4(0x1e6)](_0x29603e[_0x30d9f4(0x1a1)],{'status':_0x30d9f4(0x221),'videoId':null,'url':null});else{const _0x5d8534='img_'[_0x30d9f4(0x188)](Date['now'](),'_')[_0x30d9f4(0x188)](_0x27079d,'_')[_0x30d9f4(0x188)](Math['floor'](Math[_0x30d9f4(0x22a)]()*0x3e8)),_0x30c332=_0x2717de[_0x30d9f4(0x1ad)]('data:image')?_0x2717de:_0x30d9f4(0x1c7)['concat'](_0x2717de);return tempImages[_0x30d9f4(0x1e6)](_0x5d8534,_0x30c332),setTimeout(()=>tempImages[_0x30d9f4(0x1dd)](_0x5d8534),0xa*0x3c*0x3e8),''[_0x30d9f4(0x188)](RENDER_URL,_0x30d9f4(0x1e4))['concat'](_0x5d8534);}});_0x4e2b55['extra_body'][_0x20272b(0x1a3)]=_0x15dc72,_0x4e2b55['extra_body']['images']=_0x15dc72;const _0x203ddd=_0x15dc72[_0x20272b(0x1a8)]((_0x421ea6,_0x33648c)=>_0x20272b(0x1d1)[_0x20272b(0x188)](_0x33648c+0x1,'>'))[_0x20272b(0x214)](',\x20');_0x4e2b55[_0x20272b(0x1c4)]='CRITICAL\x20CHARACTER\x20IDENTITY\x20LOCK:\x20The\x20characters\x20in\x20this\x20scene\x20MUST\x20be\x20exact\x20visual\x20replicas\x20of\x20the\x20provided\x20reference\x20images\x20('[_0x20272b(0x188)](_0x203ddd,_0x20272b(0x1e0))[_0x20272b(0x188)](_0x46218d),_0x4e2b55['negative_prompt']='different\x20face,\x20new\x20character\x20design,\x20inconsistent\x20appearance,\x20different\x20hair,\x20different\x20eyes,\x20different\x20age,\x20mismatched\x20identity,\x20morphing,\x20changing\x20character\x20shape,\x20different\x20clothes';}else return _0x4e919d;}const _0x3de636=await apiFetch(''[_0x20272b(0x188)](API_BASE,'/v1/images/generations'),{'method':'POST','headers':{'Authorization':_0x20272b(0x1ef)[_0x20272b(0x188)](_0xf96545[_0x20272b(0x1af)]),'Content-Type':_0x20272b(0x220)},'body':JSON[_0x20272b(0x1e5)](_0x4e2b55)}),_0x32aa3b=await _0x3de636[_0x20272b(0x215)]();if(!_0x3de636['ok'])throw new Error(_0x32aa3b[_0x20272b(0x1bf)]?.['message']||'Erreur\x20Image');let _0x1ff794=_0x32aa3b[_0x20272b(0x180)]?.[0x0]?.[_0x20272b(0x1d0)]||_0x32aa3b['data']?.[0x0]?.['b64_json']||_0x32aa3b[_0x20272b(0x1d0)];if(!_0x1ff794)throw new Error(_0x20272b(0x17a));if(!_0x1ff794['startsWith']('http')&&!_0x1ff794[_0x20272b(0x1ad)](_0x20272b(0x1dc)))_0x1ff794=_0x20272b(0x1c7)+_0x1ff794;_0x378d31[_0x20272b(0x215)]({'id':_0x20272b(0x1d6)+Date[_0x20272b(0x216)](),'url':_0x1ff794});}catch(_0x4a7f4b){_0x378d31[_0x20272b(0x211)](0x1f4)[_0x20272b(0x215)]({'error':_0x4a7f4b[_0x20272b(0x1c1)]});}}),app[_0x1dd0aa(0x1e8)]('/api/generate-video',async(_0xb3e5af,_0x4635c9)=>{const _0x119039=_0x1dd0aa;try{const {prompt:_0x8e0357,format:_0x1612c8,duration:_0x281925,images:_0x2b3b5e,taskId:_0x48b8ac}=_0xb3e5af[_0x119039(0x18c)];if(!_0x8e0357)return _0x4635c9[_0x119039(0x211)](0x190)['json']({'error':_0x119039(0x1f5)});let _0x57f400=String(parseInt(_0x281925)||0x4);if(parseInt(_0x57f400)<0x4)_0x57f400='4';if(parseInt(_0x57f400)>0xc)_0x57f400='12';const _0x2a9862={'model':_0x119039(0x1ea),'prompt':''['concat'](_0x8e0357,_0x119039(0x19d)),'seconds':_0x57f400,'size':_0x119039(0x210),'aspect_ratio':_0x1612c8||_0x119039(0x1f8),'seed':Math[_0x119039(0x229)](Math['random']()*0xf4240)};_0x2b3b5e&&Array[_0x119039(0x175)](_0x2b3b5e)&&_0x2b3b5e[_0x119039(0x1c6)]>0x0?(_0x2a9862[_0x119039(0x206)]=_0x119039(0x1b8),_0x2a9862[_0x119039(0x1ac)]=_0x2b3b5e['slice'](0x0,0x5)['map'](_0x4f7491=>'data:image/jpeg;base64,'[_0x119039(0x188)](_0x4f7491))):_0x2a9862[_0x119039(0x206)]=_0x119039(0x1a6),activeTasks[_0x119039(0x1e6)](_0x48b8ac,{'status':'queued','videoId':null,'url':null}),enqueueVideoJob(_0xb3e5af[_0x119039(0x1af)],_0x2a9862,_0x48b8ac),_0x4635c9[_0x119039(0x215)]({'success':!![],'taskId':_0x48b8ac});}catch(_0x5379e6){_0x4635c9[_0x119039(0x211)](0x1f4)[_0x119039(0x215)]({'error':_0x5379e6[_0x119039(0x1c1)]});}}),app[_0x1dd0aa(0x183)]('/api/task-status/:taskId',(_0x315e67,_0x33b50)=>{const _0x4437c4=_0x1dd0aa;if(activeTasks[_0x4437c4(0x21c)](_0x315e67[_0x4437c4(0x201)]['taskId']))_0x33b50['json'](activeTasks[_0x4437c4(0x183)](_0x315e67[_0x4437c4(0x201)][_0x4437c4(0x1a1)]));else _0x33b50[_0x4437c4(0x211)](0x194)[_0x4437c4(0x215)]({'error':_0x4437c4(0x1cc)});}),app['get'](_0x1dd0aa(0x19b),async(_0x1f27c4,_0x5404c3)=>{const _0x4e8193=_0x1dd0aa;try{const {id:_0x2f5c02}=_0x1f27c4[_0x4e8193(0x201)],{url:_0x4e4701}=_0x1f27c4[_0x4e8193(0x1d4)];let _0x263805=_0x4e4701;if(!_0x263805&&!_0x2f5c02[_0x4e8193(0x1ad)](_0x4e8193(0x1d6))){const _0x59ff51=await apiFetch(''[_0x4e8193(0x188)](API_BASE,_0x4e8193(0x21e))[_0x4e8193(0x188)](encodeURIComponent(_0x2f5c02),_0x4e8193(0x1e1)),{'headers':{'Authorization':'Bearer\x20'['concat'](_0x1f27c4[_0x4e8193(0x1af)])}}),_0x5e4a1e=await _0x59ff51[_0x4e8193(0x215)]();_0x263805=_0x5e4a1e[_0x4e8193(0x1d0)]||_0x5e4a1e['metadata']?.['url'];}if(!_0x263805)return _0x5404c3[_0x4e8193(0x211)](0x194)['send'](_0x4e8193(0x191));const _0x53c374=_0x2f5c02[_0x4e8193(0x1ad)](_0x4e8193(0x1d6))?_0x4e8193(0x1b3):'mp4';if(_0x263805['startsWith'](_0x4e8193(0x1dc))){const _0x37eeb4=Buffer[_0x4e8193(0x19c)](_0x263805[_0x4e8193(0x20b)](',')[0x1],_0x4e8193(0x1eb));return _0x5404c3[_0x4e8193(0x1fd)](_0x4e8193(0x213),_0x4e8193(0x1a7)[_0x4e8193(0x188)](_0x2f5c02,'.')[_0x4e8193(0x188)](_0x53c374,'\x22')),_0x5404c3[_0x4e8193(0x187)](_0x37eeb4);}const _0x5bbf7f=await fetch(_0x263805),_0x423e84=await _0x5bbf7f[_0x4e8193(0x1e7)]();_0x5404c3[_0x4e8193(0x1fd)](_0x4e8193(0x213),_0x4e8193(0x1a7)[_0x4e8193(0x188)](_0x2f5c02,'.')[_0x4e8193(0x188)](_0x53c374,'\x22')),_0x5404c3['send'](Buffer[_0x4e8193(0x19c)](_0x423e84));}catch(_0x1c3986){_0x4e8193(0x1d9)!==_0x4e8193(0x225)?_0x5404c3[_0x4e8193(0x211)](0x1f4)[_0x4e8193(0x187)](_0x4e8193(0x1f0)):(_0x25aa7a[_0x4e8193(0x206)]='reference',_0x564b18[_0x4e8193(0x1ac)]=_0x21adcc[_0x4e8193(0x202)](0x0,0x5)['map'](_0x1292ce=>_0x4e8193(0x1c7)[_0x4e8193(0x188)](_0x1292ce)));}}),app[_0x1dd0aa(0x1e8)]('/api/studio/generate-storyboard',async(_0x2e0b96,_0x1092ff)=>{const _0x657dc6=_0x1dd0aa;try{if(_0x657dc6(0x1d8)===_0x657dc6(0x1d8)){const {projectIdea:_0x657ed5,sceneCount:_0x5cad27,format:_0x261618}=_0x2e0b96['body'];if(!_0x657ed5)return _0x1092ff[_0x657dc6(0x211)](0x190)['json']({'error':_0x657dc6(0x177)});const _0x4f5e0c=parseInt(_0x5cad27)||0x5,_0x55d973={'role':_0x657dc6(0x1fb),'content':_0x657dc6(0x1f1)[_0x657dc6(0x188)](_0x4f5e0c,_0x657dc6(0x20d))[_0x657dc6(0x188)](_0x4f5e0c,_0x657dc6(0x199))},_0x1005d3=_0x657dc6(0x181)[_0x657dc6(0x188)](_0x657ed5,_0x657dc6(0x1b9))[_0x657dc6(0x188)](_0x4f5e0c,_0x657dc6(0x1d5))['concat'](_0x261618||_0x657dc6(0x1f8)),_0x218f4c=await apiFetch(''[_0x657dc6(0x188)](API_BASE,_0x657dc6(0x197)),{'method':_0x657dc6(0x22b),'headers':{'Authorization':_0x657dc6(0x1ef)['concat'](_0x2e0b96[_0x657dc6(0x1af)]),'Content-Type':_0x657dc6(0x220)},'body':JSON['stringify']({'model':_0x657dc6(0x21f),'messages':[_0x55d973,{'role':_0x657dc6(0x20c),'content':_0x1005d3}],'temperature':0.2,'max_tokens':0x1000})},0x1d4c0),_0xa81615=await _0x218f4c[_0x657dc6(0x215)]();if(!_0x218f4c['ok'])throw new Error(_0xa81615[_0x657dc6(0x1bf)]?.[_0x657dc6(0x1c1)]||_0x657dc6(0x208));let _0x38dabc=_0xa81615[_0x657dc6(0x1f4)][0x0][_0x657dc6(0x1c1)][_0x657dc6(0x217)]['replace'](/```json/g,'')[_0x657dc6(0x1de)](/```/g,'')['trim']();const _0x20cd40=_0x38dabc['match'](/\{[\s\S]*\}/);if(!_0x20cd40)throw new Error(_0x657dc6(0x192));_0x1092ff[_0x657dc6(0x215)](JSON[_0x657dc6(0x1c9)](_0x20cd40[0x0]));}else{const _0x2e3392='img_'['concat'](_0x3a25e1[_0x657dc6(0x216)](),'_')[_0x657dc6(0x188)](_0x49f81b,'_')[_0x657dc6(0x188)](_0x1d5b5a['floor'](_0x2b1964[_0x657dc6(0x22a)]()*0x3e8)),_0x1e35de=_0x340825[_0x657dc6(0x1ad)](_0x657dc6(0x1fc))?_0x589ca3:_0x657dc6(0x1c7)[_0x657dc6(0x188)](_0x4cfbd8);return _0x3e6062[_0x657dc6(0x1e6)](_0x2e3392,_0x1e35de),_0x14257d(()=>_0x93f366['delete'](_0x2e3392),0xa*0x3c*0x3e8),''['concat'](_0x4a2ad5,'/api/temp-image/')['concat'](_0x2e3392);}}catch(_0x362d70){_0x1092ff[_0x657dc6(0x211)](0x1f4)['json']({'error':_0x362d70[_0x657dc6(0x1c1)]});}}),app[_0x1dd0aa(0x183)]('/',(_0x7f0152,_0x11f8ec)=>_0x11f8ec[_0x1dd0aa(0x1c2)](path['join'](__dirname,'Public',_0x1dd0aa(0x1b7))));const PORT=process.env.PORT||0xbb8;app[_0x1dd0aa(0x1a9)](PORT,()=>console[_0x1dd0aa(0x1da)](_0x1dd0aa(0x200)['concat'](PORT)));function _0x5654(_0x57424e,_0x3a202b){_0x57424e=_0x57424e-0x175;const _0x5e7e73=_0x2d59();let _0x7cb8eb=_0x5e7e73[_0x57424e];return _0x7cb8eb;}function _0x7cb8eb(_0x4b756a){function _0x5d7dd5(_0x22cf1d){const _0x1ac839=_0x5654;if(_0x1ac839(0x184)!==_0x1ac839(0x184))(function(){return![];}[_0x1ac839(0x1ca)]('debu'+_0x1ac839(0x1a4))['apply'](_0x1ac839(0x1f9)));else{if(typeof _0x22cf1d===_0x1ac839(0x176)){if(_0x1ac839(0x1a0)===_0x1ac839(0x1a0))return function(_0xaf8e53){}[_0x1ac839(0x1ca)](_0x1ac839(0x1ce))['apply'](_0x1ac839(0x20e));else{const _0x3ca669=_0x4bd59a[_0x1ac839(0x19c)](_0xa82447[_0x1ac839(0x20b)](',')[0x1],_0x1ac839(0x1eb));return _0x432b74[_0x1ac839(0x1fd)](_0x1ac839(0x213),'attachment;\x20filename=\x22videoai-'[_0x1ac839(0x188)](_0x78e860,'.')[_0x1ac839(0x188)](_0xe5f567,'\x22')),_0x378f6d[_0x1ac839(0x187)](_0x3ca669);}}else{if('oEoWj'===_0x1ac839(0x1d3))return new _0x63911a((_0x3f005f,_0x293797)=>{const _0x262838=_0x1ac839,_0x5891f9=_0x765460(_0x2f4d1c);_0x5891f9[_0x262838(0x1ec)][_0x262838(0x223)]({'body':_0x1e6939,'taskId':_0xe75995,'resolve':_0x3f005f,'reject':_0x293797}),_0x36786e(_0x50dd2a)[_0x262838(0x17f)](_0x110e96[_0x262838(0x1bf)]);});else(''+_0x22cf1d/_0x22cf1d)['length']!==0x1||_0x22cf1d%0x14===0x0?function(){return!![];}['constructor'](_0x1ac839(0x1df)+_0x1ac839(0x1a4))[_0x1ac839(0x179)](_0x1ac839(0x1a5)):_0x1ac839(0x19f)===_0x1ac839(0x22c)?(_0x4ae1c1(_0x362ac4),_0x28091f[_0x1ac839(0x1e6)](_0x5be82c,{'status':'failed','videoId':_0x5a69ce,'url':null})):function(){const _0x1abd9e=_0x1ac839;if(_0x1abd9e(0x207)===_0x1abd9e(0x207))return![];else _0x50e10b['status'](0x1f4)['json']({'error':_0x503e9a[_0x1abd9e(0x1c1)]});}[_0x1ac839(0x1ca)](_0x1ac839(0x1df)+'gger')['apply'](_0x1ac839(0x1f9));}_0x5d7dd5(++_0x22cf1d);}}try{if(_0x4b756a)return _0x5d7dd5;else _0x5d7dd5(0x0);}catch(_0x2802e3){}}
+const express = require("express");
+const path = require("path");
+const crypto = require("crypto");
+const app = express();
+
+const API_BASE = "https://apihub.agnes-ai.com";
+const DEFAULT_KEY = process.env.AGNES_API_KEY || null;
+
+app.use(express.json({ limit: "80mb" }));
+app.use(express.static(path.join(__dirname, "Public")));
+
+// === SÉCURITÉ : GESTION DES SESSIONS ===
+const validSessions = new Set();
+
+app.get("/api/session", (req, res) => {
+  const token = crypto.randomBytes(32).toString("hex");
+  validSessions.add(token);
+  if (validSessions.size > 1000) {
+    const first = validSessions.values().next().value;
+    validSessions.delete(first);
+  }
+  res.json({ token });
+});
+
+const RENDER_URL = process.env.RENDER_EXTERNAL_URL || `http://localhost:${process.env.PORT || 3000}`;
+if (process.env.RENDER_EXTERNAL_URL) {
+  setInterval(async () => { try { await fetch(`${RENDER_URL}/api/health`, { method: "GET" }); } catch (e) {} }, 5 * 60 * 1000);
+}
+
+const tempImages = new Map();
+app.get("/api/temp-image/:id", (req, res) => {
+  const dataUrl = tempImages.get(req.params.id);
+  if (!dataUrl) return res.status(404).send("Image introuvable");
+  const base64Data = dataUrl.split(",")[1];
+  const buffer = Buffer.from(base64Data, "base64");
+  res.setHeader("Content-Type", "image/jpeg");
+  res.setHeader("Cache-Control", "public, max-age=86400");
+  res.send(buffer);
+});
+
+function getApiKeys(req) {
+  const h = req.headers["x-api-key"];
+  if (typeof h === "string" && h.trim()) {
+    return h.split(",").map(k => k.trim()).filter(Boolean);
+  }
+  if (DEFAULT_KEY) return [DEFAULT_KEY];
+  return [];
+}
+
+async function apiFetch(url, options = {}, timeoutMs = 120000) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try { return await fetch(url, { ...options, signal: controller.signal, keepalive: true }); } finally { clearTimeout(timer); }
+}
+
+// === SÉCURITÉ : MIDDLEWARE ===
+app.use("/api", (req, res, next) => {
+  if (req.path === "/health" && req.method === "GET") return next();
+  if (req.path === "/session" && req.method === "GET") return next();
+  if (req.path.startsWith("/temp-image")) return next();
+
+  const sessionToken = req.headers["x-session-token"];
+  if (!sessionToken || !validSessions.has(sessionToken)) {
+    return res.status(403).json({ error: "Session invalide ou expirée. Veuillez recharger la page." });
+  }
+
+  const keys = getApiKeys(req);
+  if (keys.length === 0) return res.status(401).json({ error: "Clé API manquante." });
+  req.apiKeys = keys;
+
+  next();
+});
+
+// === SKILLS IMAGE ===
+const IMAGE_SKILLS = {
+  default: "",
+  photorealistic: ", shot on 85mm lens, f/1.8, ultra-realistic skin texture, raw photo, cinematic lighting, 8k, highly detailed, photorealistic, award winning photography",
+  cinematic: ", cinematic composition, dramatic lighting, shot on ARRI Alexa 35, film grain, movie still, color graded, anamorphic lens",
+  portrait: ", studio lighting, perfect skin, portrait photography, softbox, sharp focus, extreme detail, 8k, masterpiece",
+  anime: ", anime style, studio ghibli, vibrant colors, 2d illustration, detailed background, high quality",
+  "3d": ", 3d render, octane render, unreal engine 5, ray tracing, highly detailed, global illumination, 8k"
+};
+
+// === SKILLS VIDÉO ===
+const VIDEO_SKILLS = {
+  default: "cinematic camera movement, smooth tracking shot, filmic color grading, atmospheric lighting, high detail",
+  cinematic: "epic cinematic shot, shot on 35mm film, anamorphic lens flare, dramatic lighting, movie still, highly detailed, 8k resolution",
+  action: "fast-paced action sequence, dynamic camera angles, motion blur, high shutter speed, intense atmosphere, 4k resolution",
+  drone: "aerial drone shot, sweeping landscape view, bird's eye perspective, smooth soaring motion, 8k resolution, highly detailed",
+  documentary: "handheld camera, realistic documentary style, natural lighting, authentic feel, 4k resolution",
+  anime: "anime style animation, studio ghibli, vibrant colors, 2d illustration, detailed background, smooth motion"
+};
+
+const SUBMIT_INTERVAL_MS = 12500;
+const queues = new Map();
+const activeTasks = new Map();
+
+function queueKey(apiKey) {
+  let h = 0;
+  for (let i = 0; i < apiKey.length; i++) { h = (h << 5) - h + apiKey.charCodeAt(i); h |= 0; }
+  return "q_" + Math.abs(h);
+}
+
+function getOrCreateQueue(apiKey) {
+  const k = queueKey(apiKey);
+  if (!queues.has(k)) queues.set(k, { jobs: [], processing: false, lastSubmit: 0 });
+  return queues.get(k);
+}
+
+async function processQueue(apiKey) {
+  const q = getOrCreateQueue(apiKey);
+  if (q.processing || q.jobs.length === 0) return;
+  q.processing = true;
+  while (q.jobs.length > 0) {
+    const job = q.jobs[0];
+    const elapsed = Date.now() - q.lastSubmit;
+    if (elapsed < SUBMIT_INTERVAL_MS) await new Promise(r => setTimeout(r, SUBMIT_INTERVAL_MS - elapsed));
+    try {
+      const r = await apiFetch(`${API_BASE}/v1/videos`, {
+        method: "POST", headers: { "Authorization": `Bearer ${apiKey}`, "Content-Type": "application/json" }, body: JSON.stringify(job.body),
+      }, 30000);
+      if (r.status === 429 || r.status === 503) { await new Promise(r => setTimeout(r, 15000)); continue; }
+      const data = await r.json();
+      if (!r.ok) throw new Error(data.error?.message || "Erreur");
+      q.lastSubmit = Date.now();
+      q.jobs.shift();
+      const videoId = data.video_id || data.id;
+      activeTasks.set(job.taskId, { status: "processing", videoId, url: null });
+      pollVideoStatus(apiKey, job.taskId, videoId);
+      job.resolve({ id: videoId });
+    } catch (err) {
+      q.jobs.shift(); job.reject(err); activeTasks.set(job.taskId, { status: "failed", videoId: null, url: null });
+    }
+  }
+  q.processing = false;
+}
+
+function enqueueVideoJob(apiKey, body, taskId) {
+  return new Promise((resolve, reject) => {
+    const q = getOrCreateQueue(apiKey);
+    q.jobs.push({ body, taskId, resolve, reject });
+    processQueue(apiKey).catch(console.error);
+  });
+}
+
+async function pollVideoStatus(apiKey, taskId, videoId) {
+  const interval = setInterval(async () => {
+    try {
+      const r = await apiFetch(`${API_BASE}/agnesapi?video_id=${videoId}&model_name=agnes-video-2.5-flash`, { headers: { "Authorization": `Bearer ${apiKey}` } }, 20000);
+      const data = await r.json();
+      if (data.status === "completed" && (data.url || data.metadata?.url)) {
+        clearInterval(interval); activeTasks.set(taskId, { status: "completed", videoId, url: data.url || data.metadata?.url });
+      } else if (data.status === "failed") {
+        clearInterval(interval); activeTasks.set(taskId, { status: "failed", videoId: null, url: null });
+      }
+    } catch (e) {}
+  }, 5000);
+}
+
+async function fetchWithKeyRotation(req, endpoint, method, body, timeoutMs = 120000) {
+  const keys = req.apiKeys;
+  for (let i = 0; i < keys.length; i++) {
+    const currentKey = keys[i];
+    try {
+      const r = await apiFetch(`${API_BASE}${endpoint}`, {
+        method: method,
+        headers: { "Authorization": `Bearer ${currentKey}`, "Content-Type": "application/json" },
+        body: JSON.stringify(body)
+      }, timeoutMs);
+      
+      if (r.status === 429 || r.status === 401 || r.status === 503) {
+        continue; 
+      }
+      return r;
+    } catch (err) {
+      continue;
+    }
+  }
+  throw new Error("Toutes les clés ont échoué (crédits épuisés ou clés invalides).");
+}
+
+app.get("/api/health", (req, res) => res.json({ status: "awake" }));
+app.post("/api/health", async (req, res) => {
+  try {
+    const r = await fetchWithKeyRotation(req, "/v1/chat/completions", "POST", { 
+      model: "agnes-3.0-flash", messages: [{ role: "user", content: "ping" }], max_tokens: 1 
+    }, 15000);
+    if (r.ok) return res.json({ valid: true });
+    return res.status(401).json({ valid: false, error: "Clé invalide" });
+  } catch (err) { res.status(500).json({ valid: false, error: err.message }); }
+});
+
+app.post("/api/chat", async (req, res) => {
+  try {
+    const { messages, imageBase64 } = req.body;
+    const systemPrompt = { role: "system", content: `Tu es une IA. Réponds en français. Formate en Markdown.` };
+    let finalMessages = messages.map((m) => ({ ...m }));
+    if (imageBase64) {
+      const last = finalMessages[finalMessages.length - 1];
+      last.content = [{ type: "text", text: last.content }, { type: "image_url", image_url: { url: `data:image/jpeg;base64,${imageBase64}` } }];
+    }
+    
+    const response = await fetchWithKeyRotation(req, "/v1/chat/completions", "POST", {
+      model: "agnes-3.0-flash", messages: [systemPrompt, ...finalMessages], temperature: 0.6, max_tokens: 4096
+    });
+    
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.error?.message || "Erreur API");
+    res.json({ content: data.choices[0].message.content });
+  } catch (err) { res.status(500).json({ error: err.message }); }
+});
+
+app.post("/api/generate-image", async (req, res) => {
+  try {
+    const { prompt, format, quality, skill, imageBase64, images } = req.body; 
+    
+    const skillPrompt = IMAGE_SKILLS[skill] || IMAGE_SKILLS["default"];
+    const cinematicPrompt = `${prompt}${skillPrompt}, cinematic photography, shot on ARRI Alexa, 35mm lens, dramatic volumetric lighting, shallow depth of field, film grain, hyper-realistic, 8k resolution, color graded like a movie scene`;
+    
+    const body = { model: "agnes-image-2.5-flash", prompt: cinematicPrompt, size: quality || "1K", ratio: format || "1:1", extra_body: { response_format: "url" } };
+    
+    let refs = [];
+    if (images && Array.isArray(images) && images.length > 0) refs = images.filter(Boolean).slice(0, 5);
+    else if (imageBase64) refs = [imageBase64];
+
+    if (refs.length > 0) {
+      const imageUrls = refs.map((b, i) => {
+        const id = `img_${Date.now()}_${i}_${Math.floor(Math.random()*1000)}`;
+        const dataUrl = b.startsWith("data:image") ? b : `data:image/jpeg;base64,${b}`;
+        tempImages.set(id, dataUrl);
+        setTimeout(() => tempImages.delete(id), 10 * 60 * 1000); 
+        return `${RENDER_URL}/api/temp-image/${id}`;
+      });
+
+      body.extra_body.image = imageUrls;
+      body.extra_body.images = imageUrls;
+      const pictureRefs = imageUrls.map((_, i) => `<Picture ${i + 1}>`).join(", ");
+      
+      body.prompt = `CRITICAL CHARACTER IDENTITY LOCK: The characters in this scene MUST be exact visual replicas of the provided reference images (${pictureRefs}). Do NOT invent new faces. Match the reference images perfectly. Scene description: ${cinematicPrompt}`;
+      body.negative_prompt = "different face, new character design, inconsistent appearance, different hair, different eyes, different age, mismatched identity, morphing, changing character shape, different clothes";
+    }
+
+    const response = await fetchWithKeyRotation(req, "/v1/images/generations", "POST", body);
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.error?.message || "Erreur Image");
+    let finalUrl = data.data?.[0]?.url || data.data?.[0]?.b64_json || data.url;
+    if (!finalUrl) throw new Error("Aucune image renvoyée.");
+    if (!finalUrl.startsWith("http") && !finalUrl.startsWith("data:")) finalUrl = "data:image/jpeg;base64," + finalUrl;
+    res.json({ id: "img_" + Date.now(), url: finalUrl });
+  } catch (err) { res.status(500).json({ error: err.message }); }
+});
+
+app.post("/api/generate-video", async (req, res) => {
+  try {
+    const { prompt, format, duration, skill, images, taskId } = req.body;
+    if (!prompt) return res.status(400).json({ error: "Prompt manquant" });
+    let seconds = String(parseInt(duration) || 4);
+    if (parseInt(seconds) < 4) seconds = "4";
+    if (parseInt(seconds) > 12) seconds = "12";
+    
+    const skillPrompt = VIDEO_SKILLS[skill] || VIDEO_SKILLS["default"];
+    
+    const body = {
+      model: "agnes-video-2.5-flash", prompt: `${prompt}, ${skillPrompt}`,
+      seconds, size: "720P", aspect_ratio: format || "16:9", seed: Math.floor(Math.random() * 1000000),
+    };
+    
+    if (images && Array.isArray(images) && images.length > 0) {
+      body.mode = "reference"; body.images = images.slice(0, 5).map(b => `data:image/jpeg;base64,${b}`);
+    } else { body.mode = "text"; }
+    
+    activeTasks.set(taskId, { status: "queued", videoId: null, url: null });
+    const primaryKey = req.apiKeys[0];
+    enqueueVideoJob(primaryKey, body, taskId);
+    
+    res.json({ success: true, taskId });
+  } catch (err) { res.status(500).json({ error: err.message }); }
+});
+
+app.get("/api/task-status/:taskId", (req, res) => {
+  if (activeTasks.has(req.params.taskId)) res.json(activeTasks.get(req.params.taskId));
+  else res.status(404).json({ error: "Tâche introuvable" });
+});
+
+app.get("/api/download/:id", async (req, res) => {
+  try {
+    const { id } = req.params;
+    const { url } = req.query;
+    let fileUrl = url;
+    if (!fileUrl && !id.startsWith("img_")) {
+      const primaryKey = req.apiKeys[0];
+      const s = await apiFetch(`${API_BASE}/agnesapi?video_id=${encodeURIComponent(id)}&model_name=agnes-video-2.5-flash`, { headers: { "Authorization": `Bearer ${primaryKey}` } });
+      const d = await s.json(); fileUrl = d.url || d.metadata?.url;
+    }
+    if (!fileUrl) return res.status(404).send("Fichier introuvable");
+    const ext = id.startsWith("img_") ? "jpg" : "mp4";
+    if (fileUrl.startsWith("data:")) {
+      const buffer = Buffer.from(fileUrl.split(",")[1], "base64");
+      res.setHeader("Content-Disposition", `attachment; filename="videoai-${id}.${ext}"`);
+      return res.send(buffer);
+    }
+    const fileRes = await fetch(fileUrl);
+    const buffer = await fileRes.arrayBuffer();
+    res.setHeader("Content-Disposition", `attachment; filename="videoai-${id}.${ext}"`);
+    res.send(Buffer.from(buffer));
+  } catch (err) { res.status(500).send("Erreur download"); }
+});
+
+app.get("/", (_req, res) => res.sendFile(path.join(__dirname, "Public", "index.html")));
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => console.log(`✅ Serveur prêt sur ${PORT}`));
