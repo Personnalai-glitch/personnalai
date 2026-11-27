@@ -1,1 +1,552 @@
-(function(_0x59a859,_0x1bf74f){const _0x4685e1=_0x1107,_0x3f0dc2=_0x59a859();while(!![]){try{const _0x3d9cd8=parseInt(_0x4685e1(0x377))/0x1*(-parseInt(_0x4685e1(0x448))/0x2)+-parseInt(_0x4685e1(0x28b))/0x3*(-parseInt(_0x4685e1(0x3e6))/0x4)+-parseInt(_0x4685e1(0x2bc))/0x5*(parseInt(_0x4685e1(0x440))/0x6)+-parseInt(_0x4685e1(0x1e1))/0x7+-parseInt(_0x4685e1(0x1e6))/0x8+-parseInt(_0x4685e1(0x326))/0x9*(parseInt(_0x4685e1(0x49f))/0xa)+-parseInt(_0x4685e1(0x45f))/0xb*(-parseInt(_0x4685e1(0x3fd))/0xc);if(_0x3d9cd8===_0x1bf74f)break;else _0x3f0dc2['push'](_0x3f0dc2['shift']());}catch(_0x194334){_0x3f0dc2['push'](_0x3f0dc2['shift']());}}}(_0x2157,0xf18ad),(function(){"use strict";const _0x5979cb=_0x1107,_0x3f2b65={'emMEh':'debu','mskHa':_0x5979cb(0x20d),'iMwGC':function(_0x2e5657,_0x3c9647){return _0x2e5657===_0x3c9647;},'PzVEH':_0x5979cb(0x25d),'qalOs':_0x5979cb(0x487),'YQgBz':function(_0xbbbf96,_0x34a950){return _0xbbbf96!==_0x34a950;},'TYLqt':'Otifh','KNuGH':_0x5979cb(0x25b),'SDJWM':_0x5979cb(0x30a),'STzlS':function(_0x13bc8c,_0x52f339){return _0x13bc8c===_0x52f339;},'jqSCo':'gytMY','SuYUP':_0x5979cb(0x450),'LoeXF':function(_0x2b2570){return _0x2b2570();},'Ofxov':_0x5979cb(0x1eb),'yIAMN':function(_0xe7d0ac,_0x1d8529){return _0xe7d0ac(_0x1d8529);},'YKaYc':'click','vFItl':_0x5979cb(0x28e),'nANom':_0x5979cb(0x386),'CdRIB':'\x5c+\x5c+\x20*(?:[a-zA-Z_$][0-9a-zA-Z_$]*)','yneFM':function(_0x4f3414,_0x364ea5){return _0x4f3414(_0x364ea5);},'VdnJI':'init','sDIiN':_0x5979cb(0x345),'OTeSQ':function(_0x5be773,_0x33132f,_0x1f0b2d){return _0x5be773(_0x33132f,_0x1f0b2d);},'kSKlV':'session-del','XYuCE':function(_0x1ebb8a){return _0x1ebb8a();},'OeWpq':function(_0x149d44,_0x264a62){return _0x149d44!==_0x264a62;},'ugrWC':_0x5979cb(0x342),'dpWMS':function(_0x48af41,_0x2f3839,_0x259391){return _0x48af41(_0x2f3839,_0x259391);},'IIPtP':function(_0x1131b1){return _0x1131b1();},'cVvtG':function(_0x536fec,_0x12e88f){return _0x536fec(_0x12e88f);},'jNWkJ':_0x5979cb(0x3f6),'DlPkP':'agnes_session_token','TZuVI':_0x5979cb(0x3ae),'
+(function () {
+  "use strict";
+
+  let sessionToken = null;
+
+  async function initSession() {
+    try {
+      const res = await fetch("/api/session");
+      if (res.ok) {
+        const data = await res.json();
+        sessionToken = data.token;
+        sessionStorage.setItem("agnes_session_token", sessionToken);
+      }
+    } catch (e) {
+      console.error("Impossible d'initialiser la session sécurisée.", e);
+    }
+  }
+  initSession();
+
+  (function initWakeupBanner() {
+    const wakeupBanner = document.getElementById("wakeup-banner");
+    const wakeupBannerClose = document.getElementById("wakeup-banner-close");
+    if (wakeupBanner && wakeupBannerClose) {
+      if (sessionStorage.getItem("wakeup_banner_dismissed") === "1") wakeupBanner.hidden = true;
+      wakeupBannerClose.addEventListener("click", () => {
+        wakeupBanner.hidden = true;
+        sessionStorage.setItem("wakeup_banner_dismissed", "1");
+      });
+    }
+  })();
+
+  function escapeHtml(text) {
+    return String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function parseMarkdown(text) {
+    if (!text) return "";
+    const rawHtml = marked.parse(text);
+    return DOMPurify.sanitize(rawHtml);
+  }
+
+  async function urlToBase64(url) {
+    if (url.startsWith("data:image")) return url.split(",")[1];
+    const proxyUrl = `/api/download/${Date.now()}?url=${encodeURIComponent(url)}`;
+    const res = await fetch(proxyUrl, { headers: { "X-API-Key": getKey(), "X-Session-Token": sessionToken } });
+    const blob = await res.blob();
+    return new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onloadend = () => resolve(reader.result.split(",")[1]);
+      reader.onerror = reject;
+      reader.readAsDataURL(blob);
+    });
+  }
+
+  async function downloadFile(url, filename, id) {
+    try {
+      let blob;
+      if (url.startsWith("data:")) { blob = await (await fetch(url)).blob(); } 
+      else {
+        const proxyUrl = `/api/download/${id}?url=${encodeURIComponent(url)}`;
+        const res = await fetch(proxyUrl, { headers: { "X-API-Key": getKey(), "X-Session-Token": sessionToken } });
+        if (!res.ok) throw new Error("Erreur serveur");
+        blob = await res.blob();
+      }
+      const blobUrl = window.URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.style.display = "none"; a.href = blobUrl; a.download = filename;
+      document.body.appendChild(a); a.click(); window.URL.revokeObjectURL(blobUrl); a.remove();
+    } catch (e) { alert("Téléchargement échoué. Ouvrez via 'Voir' pour enregistrer."); }
+  }
+
+  // === GESTION DES CLÉS API ===
+  const apiModal = document.getElementById("api-modal");
+  const apiKeySave = document.getElementById("api-key-save");
+  const apiKeyStatus = document.getElementById("api-key-status");
+  const apiKeyBtn = document.getElementById("api-key-btn");
+  const apiDot = document.getElementById("api-dot");
+  const keysContainer = document.getElementById("keys-container");
+  const addKeyBtn = document.getElementById("add-key-btn");
+  
+  function getKeysArray() {
+    return JSON.parse(localStorage.getItem("agnes_keys") || "[]");
+  }
+
+  function saveKeysArray(keys) {
+    localStorage.setItem("agnes_keys", JSON.stringify(keys));
+  }
+
+  function getKey() {
+    const keys = getKeysArray();
+    return keys.join(",");
+  }
+
+  function renderKeyInputs() {
+    keysContainer.innerHTML = "";
+    const keys = getKeysArray();
+    if (keys.length === 0) keys.push("");
+
+    keys.forEach((key, index) => {
+      const input = document.createElement("input");
+      input.type = "password";
+      input.className = "input-field key-input";
+      input.placeholder = `Clé ${index + 1}…`;
+      input.value = key;
+      input.autocomplete = "off";
+      input.addEventListener("input", (e) => {
+        const currentKeys = getKeysArray();
+        currentKeys[index] = e.target.value.trim();
+        saveKeysArray(currentKeys);
+      });
+      keysContainer.appendChild(input);
+    });
+
+    addKeyBtn.disabled = keys.length >= 8;
+    addKeyBtn.textContent = keys.length >= 8 ? "Maximum 8 clés atteint" : "+ Ajouter une autre clé (Max 8)";
+  }
+
+  addKeyBtn.addEventListener("click", () => {
+    const keys = getKeysArray();
+    if (keys.length < 8) {
+      keys.push("");
+      saveKeysArray(keys);
+      renderKeyInputs();
+    }
+  });
+
+  async function validateKey(keyString) {
+    try {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 15000);
+      const r = await fetch("/api/health", { 
+        method: "POST", 
+        headers: { 
+          "Content-Type": "application/json", 
+          "X-API-Key": keyString,
+          "X-Session-Token": sessionToken
+        }, 
+        body: JSON.stringify({}), 
+        signal: controller.signal
+      });
+      clearTimeout(timer);
+      return (await r.json()).valid === true;
+    } catch { return false; }
+  }
+
+  async function bootApi() {
+    const keys = getKeysArray();
+    const firstKey = keys.find(k => k.trim() !== "");
+    
+    if (!firstKey) { apiDot.classList.remove("ok"); apiModal.hidden = false; return; }
+    
+    const ok = await validateKey(firstKey);
+    if (ok) apiDot.classList.add("ok");
+    else { apiDot.classList.remove("ok"); apiModal.hidden = false; }
+  }
+
+  apiKeySave.addEventListener("click", async () => {
+    const keys = getKeysArray().filter(k => k.trim() !== "");
+    if (keys.length === 0) return;
+    
+    apiKeySave.disabled = true;
+    apiKeyStatus.textContent = "Validation de la première clé...";
+    apiKeyStatus.className = "api-status";
+    
+    const ok = await validateKey(keys[0]);
+    apiKeySave.disabled = false;
+    
+    if (ok) { 
+      apiDot.classList.add("ok"); 
+      apiModal.hidden = true; 
+    } else { 
+      apiKeyStatus.textContent = "La première clé est invalide ou le serveur est endormi."; 
+      apiKeyStatus.className = "api-status err"; 
+    }
+  });
+
+  apiKeyBtn.addEventListener("click", () => { 
+    renderKeyInputs();
+    apiModal.hidden = false; 
+  });
+
+  renderKeyInputs();
+  bootApi();
+
+  async function apiFetch(url, options = {}) {
+    const headers = { 
+      ...(options.headers || {}), 
+      "X-API-Key": getKey(),
+      "X-Session-Token": sessionToken 
+    };
+    if (!headers["Content-Type"]) headers["Content-Type"] = "application/json";
+    return fetch(url, { ...options, headers });
+  }
+
+  const tabs = document.querySelectorAll(".tab-btn");
+  const sections = document.querySelectorAll(".section");
+  tabs.forEach((t) => t.addEventListener("click", () => {
+    tabs.forEach((b) => b.classList.remove("active"));
+    sections.forEach((s) => s.classList.remove("active"));
+    t.classList.add("active");
+    document.getElementById(`section-${t.id.split("-")[1]}`).classList.add("active");
+  }));
+
+  // CHAT
+  const chatHistory = document.getElementById("chat-history");
+  const chatInput = document.getElementById("chat-input");
+  const chatSend = document.getElementById("chat-send");
+  const chatImageUpload = document.getElementById("chat-image-upload");
+  const chatImageBtn = document.getElementById("chat-image-btn");
+  const sessionsList = document.getElementById("chat-sessions-list");
+  const newChatBtn = document.getElementById("new-chat-btn");
+
+  let chatImageBase64 = null;
+  let allSessions = JSON.parse(localStorage.getItem("adopte_chat_sessions") || "[]");
+  let currentSessionId = null;
+
+  chatImageBtn.addEventListener("click", () => chatImageUpload.click());
+  chatImageUpload.addEventListener("change", (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => { chatImageBase64 = reader.result.split(",")[1]; chatImageBtn.textContent = "✅"; };
+    reader.readAsDataURL(file);
+  });
+
+  function saveSessions() { localStorage.setItem("adopte_chat_sessions", JSON.stringify(allSessions)); }
+
+  function createNewSession() {
+    const n = { id: Date.now().toString(), title: "Nouvelle conversation", messages: [{ role: "assistant", content: "Bonjour !" }] };
+    allSessions.unshift(n); currentSessionId = n.id; saveSessions(); renderSessions(); renderChat();
+  }
+
+  function renderSessions() {
+    sessionsList.innerHTML = "";
+    allSessions.forEach((s) => {
+      const div = document.createElement("div");
+      div.className = `session-item ${s.id === currentSessionId ? "active" : ""}`;
+      div.innerHTML = `<span>${escapeHtml(s.title)}</span><button class="session-del" data-id="${s.id}">×</button>`;
+      div.addEventListener("click", (e) => {
+        if (e.target.classList.contains("session-del")) {
+          e.stopPropagation();
+          allSessions = allSessions.filter((x) => x.id !== e.target.dataset.id);
+          if (currentSessionId === e.target.dataset.id) currentSessionId = allSessions[0]?.id || null;
+          saveSessions(); renderSessions(); renderChat(); return;
+        }
+        currentSessionId = s.id; renderSessions(); renderChat();
+      });
+      sessionsList.appendChild(div);
+    });
+  }
+
+  function renderChat() {
+    chatHistory.innerHTML = "";
+    if (!currentSessionId) return;
+    const s = allSessions.find((x) => x.id === currentSessionId);
+    if (!s) return;
+    s.messages.forEach((m) => {
+      if (m.role === "user") {
+        let html = escapeHtml(m.content).replace(/\n/g, "<br>");
+        if (m.imageBase64) html += `<br><img src="data:image/jpeg;base64,${m.imageBase64}" style="max-width:200px; border-radius:8px; margin-top:8px;">`;
+        chatHistory.innerHTML += `<div class="message user">${html}</div>`;
+      } else {
+        chatHistory.innerHTML += `<div class="message assistant">${parseMarkdown(m.content)}</div>`;
+      }
+    });
+    chatHistory.scrollTop = chatHistory.scrollHeight;
+  }
+
+  newChatBtn.addEventListener("click", createNewSession);
+  if (allSessions.length === 0) createNewSession();
+  else { currentSessionId = allSessions[0].id; renderSessions(); renderChat(); }
+
+  chatSend.addEventListener("click", async () => {
+    const text = chatInput.value.trim();
+    if (!text || !currentSessionId) return;
+    const s = allSessions.find((x) => x.id === currentSessionId);
+    chatInput.value = ""; chatSend.disabled = true;
+
+    s.messages.push({ role: "user", content: text, imageBase64: chatImageBase64 || undefined });
+    if (s.title === "Nouvelle conversation") { s.title = text.slice(0, 30) + "…"; renderSessions(); }
+    saveSessions(); renderChat();
+
+    try {
+      const apiMessages = s.messages.map((m) => ({ role: m.role, content: m.content }));
+      const res = await apiFetch("/api/chat", { method: "POST", body: JSON.stringify({ messages: apiMessages, imageBase64: chatImageBase64 || undefined }) });
+      const data = await res.json();
+      if (data.content) s.messages.push({ role: "assistant", content: data.content });
+      else if (data.error) s.messages.push({ role: "assistant", content: `⚠️ Erreur : ${data.error}` });
+    } catch (e) { s.messages.push({ role: "assistant", content: "⚠️ Erreur réseau." }); }
+    saveSessions(); renderChat();
+    chatImageBase64 = null; chatImageBtn.textContent = "📷"; chatSend.disabled = false;
+  });
+
+  // IMAGE
+  const imgPrompt = document.getElementById("image-prompt");
+  const imgFormat = document.getElementById("image-format");
+  const imgQuality = document.getElementById("image-quality"); 
+  const imgSkill = document.getElementById("image-skill");
+  const imgBtn = document.getElementById("image-generate");
+  const imgArea = document.getElementById("image-result-area");
+  const imgResult = document.getElementById("image-result");
+  const imgDownload = document.getElementById("image-download");
+  const imgUploadInput = document.getElementById("image-upload");
+  const imgUploadBtn = document.getElementById("image-upload-btn");
+  const imgPreview = document.getElementById("image-preview");
+  const imageHistoryEl = document.getElementById("image-history");
+
+  let imgBase64 = null;
+
+  imgUploadBtn.addEventListener("click", () => imgUploadInput.click());
+  imgUploadInput.addEventListener("change", (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => { imgBase64 = reader.result.split(",")[1]; imgPreview.innerHTML = `<img src="${reader.result}">`; };
+    reader.readAsDataURL(file);
+  });
+
+  imgBtn.addEventListener("click", async () => {
+    if (!imgPrompt.value.trim()) return;
+    imgBtn.disabled = true; imgBtn.textContent = "Génération…"; imgArea.hidden = true;
+    try {
+      const res = await apiFetch("/api/generate-image", { 
+        method: "POST", 
+        body: JSON.stringify({ 
+          prompt: imgPrompt.value, 
+          format: imgFormat.value, 
+          quality: imgQuality.value, 
+          skill: imgSkill.value,
+          imageBase64: imgBase64 || undefined 
+        }) 
+      });
+      const data = await res.json();
+      if (data.url) {
+        imgResult.src = data.url;
+        imgDownload.onclick = (e) => { e.preventDefault(); downloadFile(data.url, `image-${data.id}.jpg`, data.id); };
+        imgArea.hidden = false;
+        const h = JSON.parse(localStorage.getItem("adopte_image_history") || "[]");
+        h.unshift({ prompt: imgPrompt.value, url: data.url, id: data.id });
+        localStorage.setItem("adopte_image_history", JSON.stringify(h.slice(0, 20)));
+        renderImageHistory();
+      } else alert(data.error);
+    } catch { alert("Erreur réseau"); }
+    imgBtn.disabled = false; imgBtn.textContent = "Générer l'image";
+  });
+
+  function renderImageHistory() {
+    const h = JSON.parse(localStorage.getItem("adopte_image_history") || "[]");
+    if (h.length === 0) { imageHistoryEl.innerHTML = "<p style='color:gray;'>Aucune image.</p>"; return; }
+    imageHistoryEl.innerHTML = h.map((i) => `
+      <div class="history-item">
+        <span class="history-prompt">${escapeHtml(i.prompt)}</span>
+        <div class="history-actions">
+          <a href="${i.url}" target="_blank" class="history-btn">Voir</a>
+          <button class="history-btn dl-img-btn" data-url="${i.url}" data-id="${i.id}">⬇ Télécharger</button>
+        </div>
+      </div>`).join("");
+    imageHistoryEl.querySelectorAll(".dl-img-btn").forEach(btn => btn.addEventListener("click", (e) => downloadFile(e.target.dataset.url, `image-${e.target.dataset.id}.jpg`, e.target.dataset.id)));
+  }
+  renderImageHistory();
+
+  // VIDÉO
+  const slotTemplate = document.getElementById("slot-template");
+  const videoSlotsArray = [];
+  const videoSlotsContainer = document.getElementById("video-slots");
+
+  function createSlot(node, index) {
+    const promptEl = node.querySelector(".slot-prompt");
+    const formatEl = node.querySelector(".slot-format");
+    const durationEl = node.querySelector(".slot-duration");
+    const skillEl = node.querySelector(".slot-skill");
+    const genBtn = node.querySelector(".slot-gen-btn");
+    const dlBtn = node.querySelector(".slot-dl-btn");
+    const statusEl = node.querySelector(".slot-status");
+    const player = node.querySelector(".slot-player");
+    const video = node.querySelector("video");
+    const imgBtn = node.querySelector(".slot-img-btn");
+    const imgInput = node.querySelector(".slot-img-input");
+    const imgPreviewContainer = node.querySelector(".slot-img-preview-container");
+    const imgPreview = node.querySelector(".slot-img-preview");
+
+    const state = { base64: null, url: null, taskId: null, pollInterval: null };
+
+    function setStatus(s, txt) {
+      statusEl.dataset.state = s;
+      statusEl.innerHTML = `<span class="dot"></span> ${txt}`;
+    }
+
+    imgBtn.addEventListener("click", () => imgInput.click());
+    imgInput.addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        state.base64 = reader.result.split(",")[1];
+        imgPreview.src = reader.result;
+        imgPreviewContainer.style.display = "block";
+        imgBtn.textContent = "✅ Image prête";
+      };
+      reader.readAsDataURL(file);
+    });
+
+    node.fillSlot = (promptText, base64Img) => {
+      promptEl.value = promptText;
+      if (base64Img) {
+        state.base64 = base64Img;
+        imgPreview.src = `data:image/jpeg;base64,${base64Img}`;
+        imgPreviewContainer.style.display = "block";
+        imgBtn.textContent = "✅ Image importée";
+      } else {
+        state.base64 = null;
+        imgPreviewContainer.style.display = "none";
+        imgBtn.textContent = "📷 Ajouter une image";
+      }
+      setStatus("idle", "Prêt (Importé)");
+      node.scrollIntoView({ behavior: "smooth", block: "center" });
+    };
+
+    function startPolling(taskId) {
+      if (state.pollInterval) clearInterval(state.pollInterval);
+      state.pollInterval = setInterval(async () => {
+        try {
+          const res = await apiFetch(`/api/task-status/${taskId}`);
+          if (!res.ok) return;
+          const info = await res.json();
+          if (info.status === "completed" && info.url) {
+            clearInterval(state.pollInterval);
+            state.url = info.url; node.dataset.url = info.url;
+            video.src = info.url; player.hidden = false; dlBtn.disabled = false;
+            setStatus("ready", "Prête"); genBtn.disabled = false;
+            const saved = JSON.parse(localStorage.getItem(`video_task_${taskId}`) || "{}");
+            if (saved.prompt) {
+              const h = JSON.parse(localStorage.getItem("adopte_video_history") || "[]");
+              h.unshift({ prompt: saved.prompt, url: info.url, id: taskId });
+              localStorage.setItem("adopte_video_history", JSON.stringify(h.slice(0, 20)));
+              renderVideoHistory();
+            }
+            localStorage.removeItem(`video_task_${taskId}`);
+          } else if (info.status === "failed") {
+            clearInterval(state.pollInterval); setStatus("error", "Échec"); genBtn.disabled = false;
+            localStorage.removeItem(`video_task_${taskId}`);
+          } else if (info.status === "processing") { setStatus("loading", "Génération…"); }
+          else if (info.status === "queued") { setStatus("queued", "En file d'attente…"); }
+        } catch (e) {}
+      }, 3000);
+    }
+
+    genBtn.addEventListener("click", async () => {
+      if (!promptEl.value.trim()) return;
+      if (!state.taskId) state.taskId = "task_" + Date.now() + "_" + Math.floor(Math.random()*1000);
+      genBtn.disabled = true; dlBtn.disabled = true; player.hidden = true;
+      setStatus("queued", "Envoi...");
+      
+      const body = { 
+        prompt: promptEl.value.trim(), 
+        format: formatEl.value, 
+        duration: parseInt(durationEl.value, 10), 
+        skill: skillEl.value, 
+        taskId: state.taskId 
+      };
+      
+      if (state.base64) body.images = [state.base64];
+      try {
+        const res = await apiFetch("/api/generate-video", { method: "POST", body: JSON.stringify(body) });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || "Erreur serveur");
+        node.dataset.taskId = state.taskId;
+        localStorage.setItem(`video_task_${state.taskId}`, JSON.stringify({ prompt: promptEl.value.trim(), slotIndex: index }));
+        startPolling(state.taskId);
+      } catch (e) { setStatus("error", "Erreur : " + e.message); genBtn.disabled = false; }
+    });
+
+    dlBtn.addEventListener("click", () => { 
+      const dlUrl = state.url || node.dataset.url;
+      const dlId = state.taskId || node.dataset.taskId;
+      if (dlUrl) downloadFile(dlUrl, `video-${dlId}.mp4`, dlId); 
+    });
+  }
+
+  for (let i = 0; i < 10; i++) {
+    const node = slotTemplate.content.firstElementChild.cloneNode(true);
+    node.querySelector(".slot-num").textContent = `#${i + 1}`;
+    videoSlotsContainer.appendChild(node);
+    createSlot(node, i);
+    videoSlotsArray.push(node);
+  }
+
+  function resumePendingJobs() {
+    document.querySelectorAll(".slot").forEach(node => {
+      const promptVal = node.querySelector(".slot-prompt").value.trim();
+      if (!promptVal) return;
+      for (let i = 0; i < localStorage.length; i++) {
+        const key = localStorage.key(i);
+        if (key.startsWith("video_task_")) {
+          const job = JSON.parse(localStorage.getItem(key));
+          if (job.prompt === promptVal) {
+            const statusEl = node.querySelector(".slot-status");
+            if (statusEl && statusEl.dataset.state !== "ready") {
+              const taskId = key.replace("video_task_", "");
+              node.dataset.taskId = taskId;
+              const pollInterval = setInterval(async () => {
+                try {
+                  const res = await apiFetch(`/api/task-status/${taskId}`);
+                  if (!res.ok) return;
+                  const info = await res.json();
+                  if (info.status === "completed" && info.url) {
+                    clearInterval(pollInterval);
+                    node.querySelector("video").src = info.url; node.querySelector(".slot-player").hidden = false;
+                    node.querySelector(".slot-dl-btn").disabled = false; node.dataset.url = info.url;
+                    statusEl.dataset.state = "ready"; statusEl.innerHTML = `<span class="dot"></span> Prête`; 
+                    node.querySelector(".slot-gen-btn").disabled = false;
+                    const saved = JSON.parse(localStorage.getItem(key) || "{}");
+                    if (saved.prompt) {
+                      const h = JSON.parse(localStorage.getItem("adopte_video_history") || "[]");
+                      h.unshift({ prompt: saved.prompt, url: info.url, id: taskId });
+                      localStorage.setItem("adopte_video_history", JSON.stringify(h.slice(0, 20)));
+                      renderVideoHistory();
+                    }
+                    localStorage.removeItem(key);
+                  } else if (info.status === "failed") {
+                    clearInterval(pollInterval); statusEl.dataset.state = "error"; statusEl.innerHTML = `<span class="dot"></span> Échec`;
+                    node.querySelector(".slot-gen-btn").disabled = false; localStorage.removeItem(key);
+                  }
+                } catch(e) {}
+              }, 3000);
+            }
+          }
+        }
+      }
+    });
+  }
+
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") resumePendingJobs(); });
+  resumePendingJobs();
+
+  function renderVideoHistory() {
+    const el = document.getElementById("video-history");
+    const h = JSON.parse(localStorage.getItem("adopte_video_history") || "[]");
+    if (h.length === 0) { el.innerHTML = "<p style='color:gray;'>Aucune vidéo.</p>"; return; }
+    el.innerHTML = h.map((i) => `
+      <div class="history-item">
+        <span class="history-prompt">${escapeHtml(i.prompt)}</span>
+        <div class="history-actions">
+          <a href="${i.url}" target="_blank" class="history-btn">Voir</a>
+          <button class="history-btn dl-vid-btn" data-url="${i.url}" data-id="${i.id}">⬇ Télécharger</button>
+        </div>
+      </div>`).join("");
+    el.querySelectorAll(".dl-vid-btn").forEach(btn => btn.addEventListener("click", (e) => downloadFile(e.target.dataset.url, `video-${e.target.dataset.id}.mp4`, e.target.dataset.id)));
+  }
+  renderVideoHistory();
+
+})();
